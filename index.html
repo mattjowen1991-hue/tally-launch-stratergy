@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tally — Launch Strategy & Marketing Plan</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0a0e27;--navy-l:#0d1230;--navy-c:#111827;
+  --cyan:#00d4ff;--green:#10b981;--amber:#f59e0b;--red:#f43f5e;--purple:#8b5cf6;
+  --border:rgba(255,255,255,0.08);--text:#e2e8f0;--muted:rgba(255,255,255,0.5);--faint:rgba(255,255,255,0.15)
+}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--navy);color:var(--text);line-height:1.7;font-size:15px}
+nav{position:sticky;top:0;z-index:200;background:rgba(10,14,39,0.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 20px}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px}
+.nav-logo{font-size:20px;font-weight:800;background:linear-gradient(135deg,var(--cyan),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-decoration:none}
+.nav-links{display:flex;gap:18px;list-style:none}
+.nav-links a{font-size:12px;color:var(--muted);text-decoration:none}
+.nav-links a:hover{color:var(--text)}
+.mob-toggle{display:none;background:none;border:none;color:var(--text);font-size:20px;cursor:pointer}
+.hero{background:linear-gradient(180deg,var(--navy-l),var(--navy));border-bottom:1px solid var(--border);padding:56px 20px 48px;text-align:center}
+.hero-inner{max-width:720px;margin:0 auto}
+.badge{display:inline-block;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.2);color:var(--cyan);font-size:11px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:0.5px;margin-bottom:18px;text-transform:uppercase}
+h1{font-size:38px;font-weight:800;letter-spacing:-1px;margin-bottom:12px;background:linear-gradient(135deg,#fff 0%,var(--cyan) 60%,var(--green) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.2}
+.hero-sub{font-size:15px;color:var(--muted);max-width:520px;margin:0 auto 28px}
+.hero-pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.pill{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:20px;padding:4px 12px;font-size:12px;color:var(--muted)}
+.page{max-width:960px;margin:0 auto;padding:40px 20px 80px}
+.toc{background:var(--navy-l);border:1px solid rgba(0,212,255,0.15);border-radius:14px;padding:20px 24px;margin-bottom:40px}
+.toc-title{font-size:11px;font-weight:700;color:var(--cyan);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:12px}
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px}
+.toc-grid a{font-size:13px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;padding:4px 0}
+.toc-grid a:hover{color:var(--cyan)}
+.toc-num{font-size:11px;color:var(--faint);min-width:22px}
+section{margin-bottom:56px;scroll-margin-top:70px}
+h2{font-size:22px;font-weight:700;margin-bottom:4px;color:#fff}
+.sec-sub{font-size:13px;color:var(--muted);margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+h3{font-size:16px;font-weight:600;color:var(--cyan);margin:22px 0 8px}
+h4{font-size:14px;font-weight:600;color:var(--text);margin:14px 0 4px}
+p{color:rgba(255,255,255,0.7);margin-bottom:10px;line-height:1.8}
+.card{background:var(--navy-l);border:1px solid var(--border);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:12px}
+.card-sm{background:var(--navy-l);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.clabel{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:6px}
+.cval{font-size:13px;color:rgba(255,255,255,0.65);line-height:1.6}
+.phase-strip{display:flex;gap:0;margin:20px 0;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.phase-block{flex:1;padding:14px 12px;text-align:center;border-right:1px solid var(--border)}
+.phase-block:last-child{border-right:none}
+.ph-num{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;opacity:0.6}
+.ph-title{font-size:12px;font-weight:600}
+.ph-months{font-size:11px;margin-top:3px;opacity:0.5}
+.timeline{display:flex;flex-direction:column;gap:0}
+.tl-item{display:flex;gap:16px;padding:0 0 24px}
+.tl-left{display:flex;flex-direction:column;align-items:center;width:36px;flex-shrink:0}
+.tl-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0;margin-top:4px}
+.tl-line{width:2px;flex:1;margin-top:4px;opacity:0.15}
+.tl-content{flex:1;padding-bottom:4px}
+.tl-month{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px}
+.tl-title{font-size:15px;font-weight:600;color:#fff;margin-bottom:6px}
+.tl-items{list-style:none;display:flex;flex-direction:column;gap:4px}
+.tl-items li{font-size:13px;color:rgba(255,255,255,0.6);padding-left:14px;position:relative;line-height:1.5}
+.tl-items li::before{content:'•';position:absolute;left:0;color:var(--cyan);opacity:0.6}
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:16px 0}
+.metric{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center}
+.metric-val{font-size:20px;font-weight:700;margin-bottom:2px}
+.metric-label{font-size:11px;color:var(--muted)}
+.table-wrap{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:400px}
+th{text-align:left;padding:9px 12px;background:rgba(0,212,255,0.06);color:var(--cyan);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;border-bottom:1px solid var(--border)}
+td{padding:9px 12px;border-bottom:1px solid rgba(255,255,255,0.04);color:rgba(255,255,255,0.65);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td:first-child{color:#fff;font-weight:500}
+.badge-sm{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:10px;text-transform:uppercase;letter-spacing:0.3px}
+.b-cyan{background:rgba(0,212,255,0.15);color:var(--cyan);border:1px solid rgba(0,212,255,0.2)}
+.b-green{background:rgba(16,185,129,0.15);color:var(--green);border:1px solid rgba(16,185,129,0.2)}
+.b-amber{background:rgba(245,158,11,0.15);color:var(--amber);border:1px solid rgba(245,158,11,0.2)}
+.b-red{background:rgba(244,63,94,0.15);color:var(--red);border:1px solid rgba(244,63,94,0.2)}
+.b-purple{background:rgba(139,92,246,0.15);color:var(--purple);border:1px solid rgba(139,92,246,0.2)}
+.checklist{list-style:none;display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.checklist li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:rgba(255,255,255,0.65);line-height:1.5}
+.check-icon{width:18px;height:18px;border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;margin-top:1px}
+.ci-done{background:rgba(16,185,129,0.2);color:var(--green)}
+.ci-todo{background:rgba(0,212,255,0.1);color:var(--cyan)}
+.ci-warn{background:rgba(245,158,11,0.15);color:var(--amber)}
+.quote{border-left:3px solid var(--cyan);padding:12px 16px;background:rgba(0,212,255,0.04);border-radius:0 8px 8px 0;margin:16px 0}
+.quote p{color:rgba(255,255,255,0.75);font-style:italic;margin:0}
+.quote cite{font-size:12px;color:var(--muted);margin-top:6px;display:block;font-style:normal}
+footer{background:var(--navy-l);border-top:1px solid var(--border);padding:24px 20px;text-align:center}
+.fl{font-size:18px;font-weight:800;background:linear-gradient(135deg,var(--cyan),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:6px}
+footer p{font-size:12px;color:var(--faint)}
+@media(max-width:640px){
+  h1{font-size:26px}.hero{padding:40px 16px 36px}
+  .nav-links{display:none}.nav-links.open{display:flex;flex-direction:column;position:absolute;top:54px;left:0;right:0;background:rgba(10,14,39,0.98);padding:16px 20px;gap:14px;border-bottom:1px solid var(--border)}
+  .mob-toggle{display:block}.phase-strip{flex-direction:column}.phase-block{border-right:none;border-bottom:1px solid var(--border)}.phase-block:last-child{border-bottom:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Tally</a>
+    <ul class="nav-links" id="navl">
+      <li><a href="#position">Positioning</a></li>
+      <li><a href="#freemium">Freemium</a></li>
+      <li><a href="#launch">Launch</a></li>
+      <li><a href="#marketing">Marketing</a></li>
+      <li><a href="#conversion">Conversion</a></li>
+      <li><a href="#kpis">KPIs</a></li>
+      <li><a href="#tight">Pre-launch checklist</a></li>
+    </ul>
+    <button class="mob-toggle" onclick="document.getElementById('navl').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="badge">12-Month Strategy — Manual First</div>
+    <h1>Launch & Marketing Plan</h1>
+    <p class="hero-sub">Survive first. Scale second. Build cashflow before TrueLayer. Every decision in this document is made for a solo founder with zero external funding.</p>
+    <div class="hero-pills">
+      <span class="pill">Manual-first 12 months</span>
+      <span class="pill">£0 infrastructure cost</span>
+      <span class="pill">Freemium model</span>
+      <span class="pill">TrueLayer deferred</span>
+      <span class="pill">UK market focus</span>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <div class="toc-grid">
+      <a href="#position"><span class="toc-num">01</span>Positioning</a>
+      <a href="#freemium"><span class="toc-num">02</span>Freemium model</a>
+      <a href="#launch"><span class="toc-num">03</span>Launch sequence</a>
+      <a href="#marketing"><span class="toc-num">04</span>Marketing channels</a>
+      <a href="#conversion"><span class="toc-num">05</span>Conversion science</a>
+      <a href="#timeline"><span class="toc-num">06</span>12-month timeline</a>
+      <a href="#kpis"><span class="toc-num">07</span>KPI dashboard</a>
+      <a href="#tight"><span class="toc-num">08</span>Pre-launch checklist</a>
+    </div>
+  </div>
+
+  <!-- 01 POSITIONING -->
+  <section id="position">
+    <h2>01 — Positioning</h2>
+    <p class="sec-sub">How to frame Tally without automation — and why manual-first is actually a feature, not a limitation</p>
+
+    <div class="quote">
+      <p>"Track bills, debts and savings in one place in under 3 minutes a day."</p>
+      <cite>Core message — simple, specific, believable</cite>
+    </div>
+
+    <h3>The positioning angle</h3>
+    <p>Most finance apps either overwhelm with complexity (full budgeting suites) or require bank connections that make privacy-conscious users nervous. Tally sits in a clear gap: simple, manual, UK-specific, and trustworthy.</p>
+
+    <div class="card-grid">
+      <div class="card-sm"><div class="clabel" style="color:var(--cyan)">Primary position</div><div class="cval">"The UK bills control app" — not a generic budgeting tool, not a banking app. Specific, ownable, and underserved.</div></div>
+      <div class="card-sm"><div class="clabel" style="color:var(--green)">Manual = trust</div><div class="cval">Manual-first means you control your data. No bank link anxiety. People trust apps with their own numbers before they trust automation.</div></div>
+      <div class="card-sm"><div class="clabel" style="color:var(--amber)">Calm & practical</div><div class="cval">No overwhelming dashboards. No connection complexity. Calm, clear, practical — designed for real UK life, not for finance nerds.</div></div>
+      <div class="card-sm"><div class="clabel" style="color:var(--purple)">UK-specific</div><div class="cval">Council tax, direct debits, TV licence, PAYE take-home calculator. Generic apps ignore UK users. Tally is built for them.</div></div>
+    </div>
+
+    <h3>Attention hooks (copy to use everywhere)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-done">★</div>"No bank-link anxiety — your data stays yours"</li>
+      <li><div class="check-icon ci-done">★</div>"Manual-first finance for real life"</li>
+      <li><div class="check-icon ci-done">★</div>"Designed for UK bills, debt and savings"</li>
+      <li><div class="check-icon ci-done">★</div>"Control first, automation later"</li>
+      <li><div class="check-icon ci-done">★</div>"Know exactly where your money goes — in 3 minutes a day"</li>
+      <li><div class="check-icon ci-done">★</div>"Stop missing bills. Start feeling in control."</li>
+    </ul>
+
+    <h3>What NOT to say</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-warn">✕</div>"Automate your finances" — you don't do this yet, and promising it is misleading</li>
+      <li><div class="check-icon ci-warn">✕</div>"Guaranteed savings" or "save money" — FCA guidance FG24/1 prohibits misleading financial claims</li>
+      <li><div class="check-icon ci-warn">✕</div>"AI-powered" — you're not using AI for finance decisions</li>
+      <li><div class="check-icon ci-warn">✕</div>Comparing to banks or financial advice — Tally is a tracker, not financial advice</li>
+    </ul>
+  </section>
+
+  <!-- 02 FREEMIUM -->
+  <section id="freemium">
+    <h2>02 — Freemium model</h2>
+    <p class="sec-sub">What's free, what's paid, and how to present the paywall</p>
+
+    <h3>Feature split</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature</th><th>Free</th><th>Premium</th><th>Why gated</th></tr></thead>
+        <tbody>
+          <tr><td>Bill tracking</td><td>Up to 10 bills</td><td>Unlimited</td><td>DB cost grows with entries</td></tr>
+          <tr><td>Debt tracking</td><td>1 debt</td><td>Unlimited</td><td>Same</td></tr>
+          <tr><td>Savings goals</td><td>2 goals</td><td>Unlimited</td><td>Same</td></tr>
+          <tr><td>Cloud sync</td><td><span class="badge-sm b-red">Local only</span></td><td><span class="badge-sm b-green">Full sync</span></td><td>Supabase bandwidth cost</td></tr>
+          <tr><td>Multi-device</td><td><span class="badge-sm b-red">No</span></td><td><span class="badge-sm b-green">Yes</span></td><td>Tied to cloud sync</td></tr>
+          <tr><td>Take-home calculator</td><td>Basic (tax + NI only)</td><td>Full (all plans, pension)</td><td>You built it — it's valuable</td></tr>
+          <tr><td>CSV data export</td><td><span class="badge-sm b-red">No</span></td><td><span class="badge-sm b-green">Yes</span></td><td>GDPR convenience feature</td></tr>
+          <tr><td>Monthly insights report</td><td><span class="badge-sm b-red">No</span></td><td><span class="badge-sm b-green">Yes</span></td><td>Retention driver</td></tr>
+          <tr><td>Priority support</td><td>Community only</td><td>Email support</td><td>Costs you time</td></tr>
+          <tr><td>Ads (future)</td><td>Possible</td><td><span class="badge-sm b-green">Ad-free</span></td><td>Revenue from free tier</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Pricing</h3>
+    <div class="card-grid">
+      <div class="card-sm" style="border-color:rgba(0,212,255,0.3)">
+        <div class="clabel" style="color:var(--cyan)">Monthly</div>
+        <div style="font-size:28px;font-weight:800;color:#fff;margin:8px 0">£4.99<span style="font-size:14px;color:var(--muted)">/mo</span></div>
+        <div class="cval">Under £5 psychologically. Net ~£4.24 after Apple 15% Small Business cut.</div>
+      </div>
+      <div class="card-sm" style="border-color:rgba(16,185,129,0.3)">
+        <div class="clabel" style="color:var(--green)">Annual — lead with this</div>
+        <div style="font-size:28px;font-weight:800;color:#fff;margin:8px 0">£39.99<span style="font-size:14px;color:var(--muted)">/yr</span></div>
+        <div class="cval">£3.33/month equivalent. "2 months free" framing. Annual subscribers churn far less. This is your cashflow anchor.</div>
+      </div>
+      <div class="card-sm" style="border-color:rgba(245,158,11,0.3)">
+        <div class="clabel" style="color:var(--amber)">Founding user offer</div>
+        <div style="font-size:28px;font-weight:800;color:#fff;margin:8px 0">£29.99<span style="font-size:14px;color:var(--muted)">/yr</span></div>
+        <div class="cval">First 100 users only. Creates urgency, rewards early adopters, and locks in low-churn annual subscribers from day one.</div>
+      </div>
+    </div>
+
+    <h3>Paywall trigger points</h3>
+    <p>Don't show the paywall on first open. Show it at the moment of value — when the user has experienced Tally working for them.</p>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>User tries to add their 11th bill — "You've added 10 bills. Unlock unlimited with Premium."</li>
+      <li><div class="check-icon ci-todo">→</div>User tries to add a second debt — "Track unlimited debts with Premium."</li>
+      <li><div class="check-icon ci-todo">→</div>User tries to enable cloud sync — "Sync across devices with Premium."</li>
+      <li><div class="check-icon ci-todo">→</div>After 7 days of active use — in-app nudge: "You've tracked X bills this week — unlock the full picture."</li>
+      <li><div class="check-icon ci-todo">→</div>End of first month — "Your first monthly summary is ready — unlock it with Premium."</li>
+    </ul>
+
+    <h3>14-day free trial</h3>
+    <p>No card required upfront. Trial clock starts on first premium feature interaction (not sign-up — they need to feel the value first). At day 12, send an in-app nudge: "Your trial ends in 2 days." At day 14, soft gate with "Continue with Premium" prompt.</p>
+
+    <h3>Apple Small Business Program</h3>
+    <p>Enrol immediately at developer.apple.com. If your app earns under $1M per year (you will), Apple takes 15% instead of 30%. On £4.99/month that's the difference between £4.24 and £3.49 net per subscriber. Over 300 subscribers that's ~£225/month difference. Don't skip this.</p>
+  </section>
+
+  <!-- 03 LAUNCH SEQUENCE -->
+  <section id="launch">
+    <h2>03 — Launch sequence</h2>
+    <p class="sec-sub">How to launch Tally — step by step, in the right order</p>
+
+    <div class="phase-strip">
+      <div class="phase-block" style="background:rgba(0,212,255,0.05)"><div class="ph-num">Step 1</div><div class="ph-title" style="color:var(--cyan)">Pre-launch</div><div class="ph-months">2 weeks before</div></div>
+      <div class="phase-block" style="background:rgba(16,185,129,0.05)"><div class="ph-num">Step 2</div><div class="ph-title" style="color:var(--green)">Soft launch</div><div class="ph-months">Week 1–2</div></div>
+      <div class="phase-block" style="background:rgba(245,158,11,0.05)"><div class="ph-num">Step 3</div><div class="ph-title" style="color:var(--amber)">Content burst</div><div class="ph-months">Week 3–4</div></div>
+      <div class="phase-block" style="background:rgba(139,92,246,0.05)"><div class="ph-num">Step 4</div><div class="ph-title" style="color:var(--purple)">Public launch</div><div class="ph-months">Month 2</div></div>
+      <div class="phase-block" style="background:rgba(244,63,94,0.05)"><div class="ph-num">Step 5</div><div class="ph-title" style="color:var(--red)">Sustain</div><div class="ph-months">Month 3+</div></div>
+    </div>
+
+    <h3>Step 1 — Pre-launch (2 weeks before)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Build a simple landing page (one page — hero, 3 feature blocks, email capture, download link). Can be GitHub Pages, Carrd, or Webflow.</li>
+      <li><div class="check-icon ci-todo">→</div>Set up email capture (Mailchimp free tier). Offer "Founding user deal — 40% off annual when we launch."</li>
+      <li><div class="check-icon ci-todo">→</div>Create social accounts: @TallyFinanceUK on Instagram, TikTok, and X. Post 1 teaser — a screen recording of the app.</li>
+      <li><div class="check-icon ci-todo">→</div>Finalise App Store listing: keyword-rich title, subtitle, screenshots with benefit headlines. See Section 04 for copy.</li>
+      <li><div class="check-icon ci-todo">→</div>Submit to App Store and Google Play for review. Factor 2–3 day review time.</li>
+      <li><div class="check-icon ci-todo">→</div>Set up Discord server (or WhatsApp group for smaller beta). Invite 10–20 trusted testers.</li>
+    </ul>
+
+    <h3>Step 2 — Soft launch (week 1–2)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Send app to your 10–20 beta testers. This is friends, family, people from your WhatsApp group.</li>
+      <li><div class="check-icon ci-todo">→</div>Offer them "founding user" annual pricing as a thank-you. Even 5–10 paying users early validates the model.</li>
+      <li><div class="check-icon ci-todo">→</div>Collect feedback every day. Fix critical bugs immediately. Don't wait — momentum matters.</li>
+      <li><div class="check-icon ci-todo">→</div>Run App Store Product Page Optimisation test — test two different icon/screenshot variants. Apple provides A/B testing natively.</li>
+      <li><div class="check-icon ci-todo">→</div>Watch D1 retention obsessively. If it's below 30%, pause and fix onboarding before going wider.</li>
+    </ul>
+
+    <h3>Step 3 — Content burst (week 3–4)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Post 5–7 short videos across TikTok, Instagram Reels, and YouTube Shorts. Screen recordings of the app working. Real, not polished.</li>
+      <li><div class="check-icon ci-todo">→</div>Post in 3–5 UK personal finance communities on Reddit (r/UKPersonalFinance, r/frugalUK). Be genuine — share your story, not a promo.</li>
+      <li><div class="check-icon ci-todo">→</div>Activate your email waitlist. Send "we're live" email with founding user offer and direct download link.</li>
+      <li><div class="check-icon ci-todo">→</div>Ask your beta testers for App Store reviews. Timing is critical — ask right after they've had a positive moment in the app.</li>
+    </ul>
+
+    <h3>Step 4 — Public launch (month 2)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Post on Product Hunt. Write a genuine builder story. Reply to every comment. Schedule for a Tuesday–Thursday morning.</li>
+      <li><div class="check-icon ci-todo">→</div>Post on IndieHackers. "I built a UK bills tracker in X months — here's what I learned." Builders support builders.</li>
+      <li><div class="check-icon ci-todo">→</div>Post on r/UKPersonalFinance with a "Show HN" style post. Be transparent about what it is and isn't.</li>
+      <li><div class="check-icon ci-todo">→</div>Send a second email to your list with early traction numbers ("100 people tracking their bills with Tally").</li>
+      <li><div class="check-icon ci-todo">→</div>Close the founding user offer at this point. Create urgency — "Founding pricing ends this week."</li>
+    </ul>
+
+    <h3>Step 5 — Sustain (month 3+)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Post update notes every 2–3 weeks. Active development is a trust signal and keeps existing users engaged.</li>
+      <li><div class="check-icon ci-todo">→</div>3 short content pieces per week minimum. This is your cheapest and most scalable acquisition channel.</li>
+      <li><div class="check-icon ci-todo">→</div>Reply to every App Store review — both positive and negative. This shows up publicly and converts fence-sitters.</li>
+      <li><div class="check-icon ci-todo">→</div>Start a simple blog with UK finance content. This builds SEO over months, not weeks.</li>
+    </ul>
+  </section>
+
+  <!-- 04 MARKETING CHANNELS -->
+  <section id="marketing">
+    <h2>04 — Marketing channels</h2>
+    <p class="sec-sub">Where to find users, ranked by cost and effectiveness for a solo founder</p>
+
+    <h3>Channel 1 — Short-form video (highest ROI, zero cost)</h3>
+    <p>TikTok, Instagram Reels, YouTube Shorts. This is your primary acquisition channel. Finance content performs extremely well — people are desperately searching for "how to manage UK bills" and "debt payoff UK." You don't need a face on camera. Screen recordings of the app with a voiceover work just as well.</p>
+    <div class="card">
+      <h4>Video formats that work</h4>
+      <ul class="checklist">
+        <li><div class="check-icon ci-done">▶</div>"How I track all my UK bills in 2 minutes" — app walkthrough</li>
+        <li><div class="check-icon ci-done">▶</div>"The bill calendar method — stop missing payments" — educational</li>
+        <li><div class="check-icon ci-done">▶</div>"Debt payoff tracker walkthrough — snowball vs avalanche" — feature demo</li>
+        <li><div class="check-icon ci-done">▶</div>"I built a finance app and here's what happened" — founder story</li>
+        <li><div class="check-icon ci-done">▶</div>"Why I stopped using spreadsheets for bills" — problem/solution</li>
+        <li><div class="check-icon ci-done">▶</div>"UK take-home pay calculator — what does your salary actually pay?" — calculator demo</li>
+      </ul>
+    </div>
+    <p>Post 3x per week minimum. Consistency beats quality at this stage. Use trending UK finance sounds and hashtags: #UKPersonalFinance #BudgetingUK #DebtFreeUK #SavingsUK.</p>
+
+    <h3>Channel 2 — Reddit (high intent, zero cost)</h3>
+    <p>r/UKPersonalFinance has 600K+ members actively seeking financial tools. r/frugalUK, r/FIREUK, r/debtfree are smaller but extremely high intent. Don't spam. Give genuine value first — answer questions, share knowledge. Then mention Tally naturally when relevant.</p>
+    <div class="card">
+      <h4>Reddit launch post template</h4>
+      <p style="font-style:italic;color:rgba(255,255,255,0.6)">"I spent X months building a UK bills tracker because I couldn't find one that wasn't either too complicated or required connecting my bank. Here's what I learned building it and what it does [screenshots]. It's free to download — happy to answer any questions."</p>
+    </div>
+
+    <h3>Channel 3 — App Store Optimisation (ASO)</h3>
+    <p>Your App Store listing is a 24/7 acquisition channel. Optimise it properly and it works while you sleep.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Element</th><th>Recommendation</th></tr></thead>
+        <tbody>
+          <tr><td>Title</td><td>Tally: UK Bill & Debt Tracker</td></tr>
+          <tr><td>Subtitle</td><td>Bills, savings & debt in one place</td></tr>
+          <tr><td>Keywords</td><td>bill tracker, debt payoff, UK budgeting, direct debit, savings goal, household bills, budget planner UK</td></tr>
+          <tr><td>Screenshots</td><td>6–8 screenshots with bold benefit headline text over each one. First screenshot must hook within 2 seconds.</td></tr>
+          <tr><td>Description (first 3 lines)</td><td>Most important — shows before "more" is tapped. Lead with the core benefit, not a feature list.</td></tr>
+          <tr><td>Ratings</td><td>Ask for reviews in-app at exactly the right moment — after a positive action, not on first open.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Channel 4 — SEO / content blog</h3>
+    <p>Takes 3–6 months to kick in but compounds forever. Start now. Write 2 articles per month targeting high-intent UK finance searches.</p>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>"UK bill budgeting template 2026 — free download"</li>
+      <li><div class="check-icon ci-todo">→</div>"How to stop missing direct debits UK"</li>
+      <li><div class="check-icon ci-todo">→</div>"Debt snowball vs avalanche calculator UK"</li>
+      <li><div class="check-icon ci-todo">→</div>"UK take-home pay calculator — 2026/27 tax year"</li>
+      <li><div class="check-icon ci-todo">→</div>"Best bill tracker apps UK 2026"</li>
+    </ul>
+
+    <h3>Channel 5 — Community partnerships (months 4–6)</h3>
+    <p>Reach out to UK personal finance creators, debt coaches, and newsletter writers. Offer free premium accounts in exchange for honest reviews. A single mention in a 10K-subscriber UK finance newsletter is worth more than 100 social posts.</p>
+
+    <h3>What NOT to spend money on yet</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-warn">✕</div>Paid ads (Meta, Google, Apple Search Ads) — too expensive to test without knowing your LTV first</li>
+      <li><div class="check-icon ci-warn">✕</div>PR agencies — not worth it at this stage</li>
+      <li><div class="check-icon ci-warn">✕</div>Influencer deals — wait until you have a paywall that converts</li>
+    </ul>
+  </section>
+
+  <!-- 05 CONVERSION -->
+  <section id="conversion">
+    <h2>05 — Conversion science</h2>
+    <p class="sec-sub">How to turn installs into paying subscribers</p>
+
+    <h3>The funnel</h3>
+    <div class="phase-strip">
+      <div class="phase-block" style="background:rgba(0,212,255,0.05)"><div class="ph-num">Stage 1</div><div class="ph-title" style="color:var(--cyan)">Install</div><div class="ph-months">Store page CVR 25–35%</div></div>
+      <div class="phase-block" style="background:rgba(16,185,129,0.05)"><div class="ph-num">Stage 2</div><div class="ph-title" style="color:var(--green)">Onboarding complete</div><div class="ph-months">Target 70%+</div></div>
+      <div class="phase-block" style="background:rgba(245,158,11,0.05)"><div class="ph-num">Stage 3</div><div class="ph-title" style="color:var(--amber)">First value moment</div><div class="ph-months">First bill added D0</div></div>
+      <div class="phase-block" style="background:rgba(139,92,246,0.05)"><div class="ph-num">Stage 4</div><div class="ph-title" style="color:var(--purple)">Trial start</div><div class="ph-months">Target 8–12%</div></div>
+      <div class="phase-block" style="background:rgba(244,63,94,0.05)"><div class="ph-num">Stage 5</div><div class="ph-title" style="color:var(--red)">Trial to paid</div><div class="ph-months">Target 35–45%</div></div>
+    </div>
+
+    <h3>Day 0 is everything</h3>
+    <p>Most trial starts happen on day 0 — the day of install. If you don't hook someone in the first session, the chances of them ever paying drop dramatically. This is why the onboarding flow must end with the user adding their first bill. That is the first value moment. Everything else flows from there.</p>
+
+    <h3>In-app nudges (not annoying — timed correctly)</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-done">▶</div>After first bill added: nothing. Let them explore.</li>
+      <li><div class="check-icon ci-done">▶</div>After 5 bills added: "You're tracking £X/month in bills — unlock the full picture with Premium."</li>
+      <li><div class="check-icon ci-done">▶</div>After 7 days: "You've used Tally for a week — see your monthly insights with Premium."</li>
+      <li><div class="check-icon ci-done">▶</div>On 11th bill attempt: paywall trigger.</li>
+      <li><div class="check-icon ci-done">▶</div>End of month 1: "Your first monthly summary is ready — unlock it."</li>
+    </ul>
+
+    <h3>Paywall copy principles</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Lead with annual plan — "£39.99/year (2 months free)" — make it feel like the obvious choice</li>
+      <li><div class="check-icon ci-todo">→</div>Show social proof: "X people tracking £Y in monthly bills with Tally"</li>
+      <li><div class="check-icon ci-todo">→</div>List 3–4 specific features they're missing, not generic "unlock premium"</li>
+      <li><div class="check-icon ci-todo">→</div>"14 days free — cancel anytime" below the CTA button</li>
+      <li><div class="check-icon ci-todo">→</div>No dark patterns. Honest, clear, trustworthy.</li>
+    </ul>
+
+    <h3>Retention hooks</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-done">▶</div>Monthly summary notification: "Your April summary is ready — you tracked X bills totalling £Y"</li>
+      <li><div class="check-icon ci-done">▶</div>Bill due reminders drive daily opens — each open is a retention event</li>
+      <li><div class="check-icon ci-done">▶</div>Debt payoff milestones: "You've paid off 50% of your credit card — keep going!"</li>
+      <li><div class="check-icon ci-done">▶</div>Referral: "Invite a friend → 1 month Premium free" — launch month 7</li>
+    </ul>
+
+    <h3>Win-back flows</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">→</div>Failed trial conversion: email at day 15 — "Your trial ended. Here's what you'll miss."</li>
+      <li><div class="check-icon ci-todo">→</div>Churn survey: when someone cancels, ask why. One-question. This data is gold.</li>
+      <li><div class="check-icon ci-todo">→</div>Win-back offer: 3 months after cancellation — "We've added X since you left. Come back at 30% off."</li>
+    </ul>
+  </section>
+
+  <!-- 06 TIMELINE -->
+  <section id="timeline">
+    <h2>06 — 12-month timeline</h2>
+    <p class="sec-sub">Month by month — what to focus on, what to ignore</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot" style="background:var(--cyan)"></div><div class="tl-line" style="background:var(--cyan)"></div></div>
+        <div class="tl-content">
+          <div class="tl-month" style="color:var(--cyan)">Months 1–2</div>
+          <div class="tl-title">Foundation + launch prep</div>
+          <ul class="tl-items">
+            <li>Nail onboarding — first-run flow, 60-second setup, first bill added in session 1</li>
+            <li>Build paywall with clear premium value proposition</li>
+            <li>Add analytics events: install, onboarding complete, first bill, paywall viewed, trial start, trial converted</li>
+            <li>App Store setup: keyword-rich listing, 6–8 screenshots, compelling description</li>
+            <li>Landing page with email capture and founding user offer</li>
+            <li>Submit to App Store and Play Store for review</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot" style="background:var(--green)"></div><div class="tl-line" style="background:var(--green)"></div></div>
+        <div class="tl-content">
+          <div class="tl-month" style="color:var(--green)">Month 3</div>
+          <div class="tl-title">Soft launch — prove retention + willingness to pay</div>
+          <ul class="tl-items">
+            <li>Launch to small cohort: friends, Discord, WhatsApp group (20–50 people)</li>
+            <li>Offer founding user annual discount (40% off)</li>
+            <li>Collect direct feedback weekly — fix friction immediately</li>
+            <li>Run App Store Product Page Optimisation test</li>
+            <li>D1 retention target: 35%+. D7: 15%+. If below — fix onboarding before going wider.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot" style="background:var(--amber)"></div><div class="tl-line" style="background:var(--amber)"></div></div>
+        <div class="tl-content">
+          <div class="tl-month" style="color:var(--amber)">Months 4–6</div>
+          <div class="tl-title">Organic growth engine — build content flywheel</div>
+          <ul class="tl-items">
+            <li>3 short-form videos per week: TikTok, IG Reels, YouTube Shorts</li>
+            <li>Weekly Reddit presence in r/UKPersonalFinance and r/frugalUK</li>
+            <li>Launch simple blog: 2 articles/month targeting UK finance search terms</li>
+            <li>Product Hunt launch and IndieHackers post</li>
+            <li>Close founding user offer — create urgency before it ends</li>
+            <li>Email list activation with download link and social proof</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot" style="background:var(--purple)"></div><div class="tl-line" style="background:var(--purple)"></div></div>
+        <div class="tl-content">
+          <div class="tl-month" style="color:var(--purple)">Months 7–9</div>
+          <div class="tl-title">Monetisation optimisation — revenue per user</div>
+          <ul class="tl-items">
+            <li>Test paywall copy, trial length, and trigger timing</li>
+            <li>Annual plan as default display — "2 months free" framing</li>
+            <li>Add win-back flows: failed trial email, churn survey, win-back offer</li>
+            <li>Launch referral loop: "Invite 1 friend → 1 month free"</li>
+            <li>Add social proof to paywall ("X users tracking £Y monthly")</li>
+            <li>Reach out to UK personal finance creators for honest reviews/mentions</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot" style="background:var(--red)"></div><div class="tl-line" style="background:var(--red)"></div></div>
+        <div class="tl-content">
+          <div class="tl-month" style="color:var(--red)">Months 10–12</div>
+          <div class="tl-title">Scale + TrueLayer reserve — hit sustainable MRR</div>
+          <ul class="tl-items">
+            <li>Double down on channels that convert — cut what doesn't</li>
+            <li>Mini-partnerships: debt coaches, budgeting creators, UK finance newsletters</li>
+            <li>Start "Bank Sync coming soon" waitlist on landing page — build demand before launch</li>
+            <li>Target: £1,500+/month MRR before even considering TrueLayer</li>
+            <li>TrueLayer readiness gate: 6 months of TrueLayer + backend costs in reserve, stable paid conversion, clear MRR forecast</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 KPIS -->
+  <section id="kpis">
+    <h2>07 — KPI dashboard</h2>
+    <p class="sec-sub">The numbers you must track weekly — these are non-negotiable for a solo founder</p>
+
+    <h3>Monthly targets</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Month</th><th>Installs</th><th>Premium users</th><th>MRR</th><th>D1 retention</th></tr></thead>
+        <tbody>
+          <tr><td>Month 1–2</td><td>50–100</td><td>5–10</td><td>£25–50</td><td>Baseline</td></tr>
+          <tr><td>Month 3</td><td>200</td><td>20</td><td>£100</td><td>35%+</td></tr>
+          <tr><td>Month 6</td><td>800</td><td>80</td><td>£400</td><td>40%+</td></tr>
+          <tr><td>Month 9</td><td>1,500</td><td>180</td><td>£900</td><td>42%+</td></tr>
+          <tr><td>Month 12</td><td>3,000</td><td>300</td><td>£1,500</td><td>45%+</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Weekly metrics to track</h3>
+    <div class="metric-grid">
+      <div class="metric"><div class="metric-val" style="color:var(--cyan)">Installs</div><div class="metric-label">New downloads this week</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--green)">Store CVR</div><div class="metric-label">Target 25%+</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--amber)">D1 retention</div><div class="metric-label">Target 35%+</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--purple)">Trial start %</div><div class="metric-label">Target 8–12%</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--red)">Trial → paid</div><div class="metric-label">Target 35–45%</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--cyan)">MRR</div><div class="metric-label">Monthly recurring £</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--green)">Churn</div><div class="metric-label">Target &lt;5%/month</div></div>
+      <div class="metric"><div class="metric-val" style="color:var(--amber)">ARPPU</div><div class="metric-label">Avg revenue per user</div></div>
+    </div>
+
+    <h3>Warning signals — when to act</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Signal</th><th>Threshold</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td>D1 retention</td><td>Below 25%</td><td>Stop all acquisition. Fix onboarding immediately.</td></tr>
+          <tr><td>Trial start rate</td><td>Below 3%</td><td>Review paywall trigger timing and copy.</td></tr>
+          <tr><td>Trial-to-paid</td><td>Below 20%</td><td>Extend trial to 21 days. Review what value they experienced.</td></tr>
+          <tr><td>Churn</td><td>Above 8%/month</td><td>Survey churned users. Review retention hooks.</td></tr>
+          <tr><td>Supabase MAU</td><td>40K users</td><td>Upgrade to Supabase Pro ($25/month). Budget for this.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>TrueLayer readiness gate</h3>
+    <p>Don't touch TrueLayer until ALL of these are true:</p>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>6 months of projected TrueLayer + Edge Function costs in reserve (estimate £500–£1,000)</li>
+      <li><div class="check-icon ci-todo">✓</div>Stable paid conversion rate of 8%+ of active users</li>
+      <li><div class="check-icon ci-todo">✓</div>MRR forecast clearly covers API costs at projected user volume</li>
+      <li><div class="check-icon ci-todo">✓</div>Warm user base of 1,000+ who already trust and use the manual app</li>
+      <li><div class="check-icon ci-todo">✓</div>"Bank Sync waitlist" has 200+ sign-ups — demand proven before you build</li>
+    </ul>
+  </section>
+
+  <!-- 08 PRE-LAUNCH CHECKLIST -->
+  <section id="tight">
+    <h2>08 — Pre-launch checklist</h2>
+    <p class="sec-sub">Everything Victor flagged that must be absolutely tight before you go public</p>
+
+    <h3>Onboarding — first impressions convert free → premium</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Onboarding completes in under 60 seconds for a motivated user</li>
+      <li><div class="check-icon ci-todo">✓</div>First bill added within first session — the Add Bill modal opens automatically at end of onboarding</li>
+      <li><div class="check-icon ci-todo">✓</div>Currency picker works correctly and persists</li>
+      <li><div class="check-icon ci-todo">✓</div>Income field saves and appears correctly on Overview</li>
+      <li><div class="check-icon ci-todo">✓</div>New user starts with zero data — no demo bills (fixed ✅)</li>
+      <li><div class="check-icon ci-todo">✓</div>Progress dots show correct step (4 screens)</li>
+      <li><div class="check-icon ci-todo">✓</div>Keyboard "go" button works on income step (fixed ✅)</li>
+      <li><div class="check-icon ci-todo">✓</div>Onboarding only shows once — returning users go straight to app</li>
+    </ul>
+
+    <h3>Retention hooks — keep users coming back</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Daily bill reminders working on iOS and Android</li>
+      <li><div class="check-icon ci-todo">✓</div>Weekly summary notification fires correctly on Mondays</li>
+      <li><div class="check-icon ci-todo">✓</div>Notification permission requested at correct moment (not on first open)</li>
+      <li><div class="check-icon ci-todo">✓</div>Monthly snapshot saves correctly at month rollover</li>
+      <li><div class="check-icon ci-todo">✓</div>Overview insights are compelling — upcoming bills, vs last month, expense breakdown</li>
+    </ul>
+
+    <h3>Data integrity — users must be able to trust their numbers</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Bills total on Overview matches sum of bill amounts</li>
+      <li><div class="check-icon ci-todo">✓</div>Balance = Income minus Expenses calculates correctly</li>
+      <li><div class="check-icon ci-todo">✓</div>Debt payoff calculator gives correct timeline</li>
+      <li><div class="check-icon ci-todo">✓</div>Take-home calculator UK tax figures are accurate for 2026/27 tax year</li>
+      <li><div class="check-icon ci-todo">✓</div>Savings goal progress percentage is correct</li>
+      <li><div class="check-icon ci-todo">✓</div>Currency symbol displays consistently everywhere</li>
+    </ul>
+
+    <h3>Cloud sync — must be bulletproof</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Auto-sync fires within 3 seconds of any change</li>
+      <li><div class="check-icon ci-todo">✓</div>Sign out and sign back in — all data restored correctly</li>
+      <li><div class="check-icon ci-todo">✓</div>New device sign-in — cloud data loads correctly</li>
+      <li><div class="check-icon ci-todo">✓</div>Conflict resolution dialog shows when cloud is newer than local</li>
+      <li><div class="check-icon ci-todo">✓</div>Sync works without internet — local save still functions</li>
+      <li><div class="check-icon ci-todo">✓</div>Google Sign-In works on both iOS and Android</li>
+      <li><div class="check-icon ci-todo">✓</div>salaryCalc included in sync (fixed ✅)</li>
+    </ul>
+
+    <h3>iOS-specific — Sophie's iPhone tested</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-done">✅</div>Status bar cold start — correct colour in light and dark mode</li>
+      <li><div class="check-icon ci-done">✅</div>No rubber-band bounce on panel scroll</li>
+      <li><div class="check-icon ci-done">✅</div>Settings modal opens without white bar gap</li>
+      <li><div class="check-icon ci-done">✅</div>Calculator modal keyboard doesn't hide "Let's go" button</li>
+      <li><div class="check-icon ci-todo">✓</div>Safe area insets correct on all iPhone models (test notch + dynamic island)</li>
+      <li><div class="check-icon ci-todo">✓</div>All modals scroll correctly without background scroll bleed</li>
+    </ul>
+
+    <h3>Android-specific — Pixel tested</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-done">✅</div>App icon shows correctly (tally mark, navy background, 18% inset)</li>
+      <li><div class="check-icon ci-done">✅</div>Target SDK 35 — AAB built and uploaded</li>
+      <li><div class="check-icon ci-todo">✓</div>Back button behaviour is correct on all screens</li>
+      <li><div class="check-icon ci-todo">✓</div>Keyboard behaviour tested on Android (different from iOS)</li>
+      <li><div class="check-icon ci-todo">✓</div>App tested on at least one non-Pixel Android device</li>
+    </ul>
+
+    <h3>App Store / Play Store listing</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Title: "Tally: UK Bill & Debt Tracker"</li>
+      <li><div class="check-icon ci-todo">✓</div>Subtitle: "Bills, savings & debt in one place"</li>
+      <li><div class="check-icon ci-todo">✓</div>6–8 screenshots with benefit headlines — not just feature shots</li>
+      <li><div class="check-icon ci-todo">✓</div>Description leads with benefit, not feature list</li>
+      <li><div class="check-icon ci-todo">✓</div>Keywords include: bill tracker, debt payoff, UK budgeting, direct debit, savings goal</li>
+      <li><div class="check-icon ci-todo">✓</div>Privacy policy URL is live and accessible</li>
+      <li><div class="check-icon ci-todo">✓</div>Apple Small Business Program enrolled</li>
+      <li><div class="check-icon ci-todo">✓</div>Google Play identity verification cleared</li>
+    </ul>
+
+    <h3>Legal and compliance</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Privacy policy covers what data is collected, stored, and synced</li>
+      <li><div class="check-icon ci-todo">✓</div>Terms of service in place before premium payments go live</li>
+      <li><div class="check-icon ci-todo">✓</div>No misleading financial claims in marketing (FCA FG24/1 compliance)</li>
+      <li><div class="check-icon ci-todo">✓</div>Take-home calculator includes disclaimer: "for estimation only, not financial advice"</li>
+      <li><div class="check-icon ci-todo">✓</div>GDPR data deletion option available to users</li>
+      <li><div class="check-icon ci-todo">✓</div>Supabase data stored in EU region (check dashboard)</li>
+    </ul>
+
+    <h3>Analytics — you can't improve what you don't measure</h3>
+    <ul class="checklist">
+      <li><div class="check-icon ci-todo">✓</div>Install event tracked</li>
+      <li><div class="check-icon ci-todo">✓</div>Onboarding complete event tracked</li>
+      <li><div class="check-icon ci-todo">✓</div>First bill added event tracked</li>
+      <li><div class="check-icon ci-todo">✓</div>Paywall viewed event tracked</li>
+      <li><div class="check-icon ci-todo">✓</div>Trial started event tracked</li>
+      <li><div class="check-icon ci-todo">✓</div>Trial converted to paid event tracked</li>
+      <li><div class="check-icon ci-todo">✓</div>D1, D7, D30 retention calculable from your data</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <div class="fl">Tally</div>
+  <p>Launch Strategy & Marketing Plan — Matt Owen — April 2026</p>
+  <p style="margin-top:4px">Manual-first. UK-focused. Survive first, scale second.</p>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',()=>document.getElementById('navl').classList.remove('open'));
+});
+</script>
+</body>
+</html>
